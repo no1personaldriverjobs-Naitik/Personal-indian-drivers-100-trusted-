@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Driver Services</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f6f8;color:#17243a}
+header{background:#071b32;color:white;padding:18px;text-align:center}
+header h2{margin:0;color:#e8bd65}
+nav{padding:12px;text-align:center;background:#102c4b}
+nav a{color:white;text-decoration:none;margin:10px;font-size:14px}
+.hero{text-align:center;padding:25px 12px}
+.hero img{width:100%;max-width:650px;border-radius:12px}
+h1{color:#102c4b}
+.section{max-width:650px;margin:20px auto;padding:20px;background:white;border-radius:12px}
+.service{background:#edf2f7;padding:15px;margin:10px 0;border-radius:8px}
+label{display:block;margin-top:14px;font-weight:bold}
+input,select,textarea{width:100%;padding:13px;margin-top:7px;border:1px solid #ccc;border-radius:7px;font-size:16px}
+button{width:100%;padding:15px;background:#16834a;color:white;border:0;border-radius:8px;font-size:17px;margin-top:20px}
+footer{text-align:center;background:#071b32;color:white;padding:22px}
+</style>
+</head>
+<body>
+
+<header>
+<h2>PERSONAL DRIVER SERVICES</h2>
+<p>आपका सफर, हमारी जिम्मेदारी</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#booking">Book Driver</a>
+</nav>
+
+<div class="hero" id="home">
+<img src="1798005261382.png" alt="Professional Driver Services Poster">
+<h1>Welcome to Personal Driver Services</h1>
+<p>Trusted Professional Drivers for Your Journey</p>
+</div>
+
+<section class="section" id="services">
+<h1>Our Services</h1>
+<div class="service">
+<h3>🚘 Full Time Driver</h3>
+<p>Personal driver for your daily needs.</p>
+</div>
+<div class="service">
+<h3>🚗 Part Time Driver</h3>
+<p>Driver according to your requirements.</p>
+</div>
+<div class="service">
+<h3>⭐ Private Car Driver</h3>
+<p>Professional driving service for your car.</p>
+</div>
+</section>
+
+<section class="section" id="booking">
+<h1>Book Your Driver</h1>
+<p>अपनी जानकारी भरें। हम आपसे संपर्क करेंगे।</p>
+
+<form id="bookingForm">
+<label>Your Name</label>
+<input id="name" required placeholder="Enter your name">
+
+<label>Mobile Number</label>
+<input id="phone" type="tel" required placeholder="Your mobile number">
+
+<label>City</label>
+<input id="city" required placeholder="Delhi, Noida, Gurgaon">
+
+<label>Driver Service</label>
+<select id="service">
+<option>Full Time Driver</option>
+<option>Part Time Driver</option>
+<option>Private Car Driver</option>
+<option>Temporary Driver</option>
+</select>
+
+<label>Your Message</label>
+<textarea id="message" rows="4" placeholder="Tell us your requirements"></textarea>
+
+<button type="submit">Send Booking on WhatsApp</button>
+</form>
+</section>
+
+<footer>
+<h3>PERSONAL DRIVER SERVICES</h3>
+<p>Respect • Safety • Trust</p>
+<p>Thank you for visiting our website!</p>
+</footer>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+// Replace with an adult-managed business WhatsApp number
+const businessNumber="918285564114";
+
+const text=
+"New Driver Booking\n"+
+"Name: "+document.getElementById("name").value+"\n"+
+"Mobile: "+document.getElementById("phone").value+"\n"+
+"City: "+document.getElementById("city").value+"\n"+
+"Service: "+document.getElementById("service").value+"\n"+
+"Message: "+document.getElementById("message").value;
+
+window.open("https://wa.me/"+businessNumber+"?text="+encodeURIComponent(text),"_blank");
+});
+</script>
+
+</body>
+</html>
